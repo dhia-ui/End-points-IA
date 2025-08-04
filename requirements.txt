@@ -1,0 +1,10 @@
+# requirements.txt
+fastapi
+uvicorn
+pydantic
+python-multipart
+pillow
+PyMuPDF
+easyocr
+elasticsearch
+xmlrpc.client
